@@ -1,0 +1,7 @@
+Compiler: gcc (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0
+Flags: -std=c99 -Wall -Wextra -Werror -ffp-contract=off -mno-fma -fno-builtin
+FMA=0 (O0=0, O2=0)
+-O0 == -O2 (sha256: 2d1f21c25244ad82efc200cb5a3199c5e85342cdaa35d2bb655a07f5728ffeca)
+UBSan+ASan: PASS (control + --selftest)
+CERTIFY PASS: Theorem 1, Theorem 2 (5 rational regimes), Theorem 3 (bifurcation), and Tent 509/1000 < G(0,0) < 510/1000, G(1/2,1/2) < 1/2 certified exactly.
+SELFTEST PASS: control=0, 4/4 sabotaged mutants rejected

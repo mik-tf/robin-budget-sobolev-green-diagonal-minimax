@@ -1,0 +1,31 @@
+{
+  "title": "Sharp Minimax Extremals, Uniform-Core Rigidity, and Central-Spike Bifurcation for the Robin Budget Sobolev Constant",
+  "version": "1.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mik-tf/robin-budget-sobolev-green-diagonal-minimax",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ],
+  "description": "<p>Given Robin parameters alpha, beta &gt; 0 and a total mass budget M &gt;= 0, we determine the exact supremum and infimum of the sharp one-dimensional Robin Sobolev constant S(V; alpha, beta) = max_x G_V(x, x) over nonnegative L^1 potentials V of integral M, together with the unique optimizers in the weak-* closure of nonnegative Radon measures. Boundary Dirac atoms maximize S, while a uniform interior core plus endpoint atoms uniquely minimizes S above alpha + M &gt; beta / (1 + beta). We also characterize finite-threshold central-spike peak bifurcation for a &lt; 2 versus interior persistence for a &gt;= 2, and show that a symmetric concave tent strictly increases S above the uniform minimum.</p>",
+  "creators": [
+    {
+      "name": "Perreault, Michaël",
+      "orcid": "0009-0003-0017-7658",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "Robin Sobolev constant",
+    "Green's function diagonal",
+    "potential optimization",
+    "uniform-core rigidity",
+    "measure relaxation",
+    "peak bifurcation"
+  ],
+  "language": "eng"
+}

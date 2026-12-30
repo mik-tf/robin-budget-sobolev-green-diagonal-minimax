@@ -1,0 +1,23 @@
+Adversarial Boundary-Hypothesis Scan
+Paper: Sharp Minimax Extremals, Uniform-Core Rigidity, and Central-Spike Bifurcation for the Robin Budget Sobolev Constant
+Date: 2026-12-30
+Status: PASS
+
+1. General hypotheses (alpha, beta > 0, M >= 0):
+   - Positivity alpha, beta > 0: required in Theorems 1-3 for symmetric nondegeneracy and strict monotonicity at both endpoints. Note: coercivity of Q_{mu; alpha, beta} on H^1(0,1) already holds whenever at least one endpoint stiffness is positive, or when alpha = beta = 0 and M > 0 (since |u(x)| <= M^{-1/2} ||u||_{L^2(mu)} + ||u'||_2, where constants give a lower bound S >= 1/M and boundary concentration gives larger values such as S(M delta_0; 0, 0) >= 1 + 1/M via u(x) = 1 + Mx). Blowup S = infinity occurs only when alpha = beta = M = 0.
+   - Zero budget M = 0: Theorem 1 gives max{F(alpha, beta), F(alpha, beta)} = F(alpha, beta) with unique zero measure; Theorem 2 gives both branches continuous at M = 0: if a <= c = b/(1+b), S = 1/(a+c) = F(a,b); if a > c, k_min = 2/(1 + 1/a + 1/b) gives 1/(2k_min) = (1 + 1/a + 1/b)/4 = F(a,b). Sampled in `code/verify.py`.
+   - Symmetric endpoints alpha = beta, M > 0: Theorem 1 gives F(alpha + M, alpha) = F(alpha, alpha + M) with exactly two maximizers M delta_0 and M delta_1 (splitting mass between {0, 1} strictly decreases S); Theorem 2 gives l(k) = r(k) and equal endpoint atoms (k - alpha)_+.
+
+2. Theorem 1 (Supremum and clipped vertex):
+   - Unconstrained vertex v = (1 + 1/b - 1/a)/2 outside [0, 1]: clipped to 0 when 1/a >= 1 + 1/b (a <= c) and to 1 when 1/b >= 1 + 1/a. Upper bound verified in Lean (`clipped_vertex_max`); both clipping equalities (2/3, 2) and (2, 2/3) sampled in `code/verify.py`, and `(1/4, 2, 1/4)` certified in C99 and `code/verify.py`.
+   - Endpoint-atom L^1 non-attainment for M > 0: follows from uniqueness of the boundary Dirac maximizers in measure space; checked numerically by L^1 boundary-spike convergence in `code/verify.py` (errors 0.004054 -> 0.001576 -> 0.000389).
+
+3. Theorem 2 (Infimum, uniform core, and uniqueness rigidity):
+   - Boundary seam a + M = c: at a + M = c, k_min = c gives d(c) = 0, atom (c - a) = M at 0, and 1/(2c) = 1/(2(a + M)) = 1/(a + M + c), matching both regimes continuously. Checked in `code/verify.py`.
+   - L^1_+ attainment seam k = a (a >= c): M_crit = a^2 (1 + 1/b - 1/a). Checked at (1,1,1) -> k=1 <= 1 (attained), (3,6,2) -> k=2 <= 3 (attained), (1,4,4) -> k=2 > 1 (single atom at 0), (1,1,6) -> k=2 > 1 (atoms at 0 and 1), and seam cases k = a, k = b.
+   - Very small stiffnesses (a = b = 1e-9, M = 1) and swapped orientation (alpha = 2, beta = 1/4, M = 1/4): verified in `code/verify.py`.
+   - Uniqueness rigidity with Phi = C on supp(mu_0): verified that k > a forces l = 0 in I and k > b forces r = 0 so 1 in I; hence supp(mu_0) subseteq I always holds. Pole x = l always carries positive atom mass in nu_bar even at d = 0. Abstract lower bound formalized in Lean (`averaged_green_minimax`, `mean_square_constant_on_core`).
+
+4. Theorem 3 (Central-spike bifurcation and concave tent):
+   - Seam a = 2: 1/4 - 1/(2a) vanishes at a = 2, so x_*(2, M) = 1/(2(M + 1)) -> 0^+ strictly inside (0, 1/2) for every M > 0; for a < 2, finite threshold M_c(a) = 4a^2/(4 - a^2) verified in Lean (`central_spike_bifurcation`) and C99 (`a = 1/2, 1, 3/2`).
+   - Nonconstant concave tent at (1, 1, 1): exact rational Taylor enclosure in `code/certify_robin_sobolev.c` certifies 509/1000 < G(0,0) < 510/1000 and G(1/2, 1/2) < 1/2, feeding the analytic shape proof w'' - 16xw = 8g > 0; crosschecked by 50-digit `mpmath`, P1 FEM, and independent finite-volume Green's matrices (`S(V_tent) ~ 0.50923787 > 1/2`).

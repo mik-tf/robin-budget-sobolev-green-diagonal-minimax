@@ -1,0 +1,22 @@
+[1/5] Exact 50-digit benchmark & boundary-seam verification...
+  (a=1, b=1, M=1): S_inf=0.5 (err=0.0), S_sup=0.625 (err=0.0), k=1.0, atoms=(0.0,0.0)
+  (a=1, b=1, M=6): S_inf=0.25 (err=1.46e-47), S_sup=0.535714285714 (err=0.0), k=2.0, atoms=(1.0,1.0)
+  (a=0.25, b=2, M=0.25): S_inf=0.857142857143 (err=1.34e-51), S_sup=1.0612244898 (err=0.0), k=0.0, atoms=(0.25,0.0)
+  (a=3, b=6, M=2): S_inf=0.25 (err=5.84e-47), S_sup=0.364583333333 (err=6.68e-52), k=2.0, atoms=(0.0,0.0)
+  (a=1, b=4, M=4): S_inf=0.25 (err=1.95e-47), S_sup=0.53125 (err=0.0), k=2.0, atoms=(1.0,0.0)
+[2/5] L^1_+ spike approximation to measure atoms (supremum & infimum)...
+  L^1 supremum gap errs: [0.004054, 0.001576, 0.000389]
+  L^1 infimum  gap errs: [0.008635, 0.003644, 0.000932]
+[3/5] Concave tent counterexample (50-digit Taylor + FEM check)...
+  G(0,0) = 0.509065910376489762, G(1/2,1/2) = 0.475935770107642468, x_* = 0.0192341930634, S(tent) = 0.509237869694954351 > 0.5 (FEM=0.50923754)
+[4/5] Random nonnegative L^1 potentials vs exact inf and sup...
+  (a=1.0, b=1.0, M=1.0): 15 trials in [0.501695, 0.561638] within [0.500000, 0.625000]
+  (a=1.0, b=1.0, M=6.0): 15 trials in [0.271316, 0.422194] within [0.250000, 0.535714]
+  (a=0.25, b=2.0, M=0.25): 15 trials in [0.910009, 0.998499] within [0.857143, 1.061224]
+  (a=1.0, b=4.0, M=4.0): 15 trials in [0.276635, 0.429129] within [0.250000, 0.531250]
+[5/5] Central-spike peak bifurcation across a < 2 vs a >= 2...
+  a=1.0 (<2): M_c=1.333333, peaks hit endpoints for M >= M_c
+  a=1.5 (<2): M_c=5.142857, peaks hit endpoints for M >= M_c
+  a=2.0 (>=2): peaks persist in interior (x_* -> 0.000000)
+  a=3.0 (>=2): peaks persist in interior (x_* -> 0.083333)
+ALL PASS

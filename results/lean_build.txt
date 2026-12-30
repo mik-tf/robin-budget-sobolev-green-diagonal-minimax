@@ -1,0 +1,78 @@
+=== lake build ===
+⚠ [5618/5622] Replayed RobinSobolev.Basic
+warning: RobinSobolev/Basic.lean: imports `Mathlib.Analysis.SpecialFunctions.ExpDeriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: RobinSobolev/Basic.lean: imports `Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: RobinSobolev/Basic.lean: imports `Mathlib.MeasureTheory.Integral.Bochner.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [5619/5622] Ran RobinSobolev.Basic:irArts
+warning: RobinSobolev/Basic.lean: imports `Mathlib.Analysis.SpecialFunctions.ExpDeriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: RobinSobolev/Basic.lean: imports `Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: RobinSobolev/Basic.lean: imports `Mathlib.MeasureTheory.Integral.Bochner.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (5622 jobs).
+=== AxiomsCheck.lean ===
+'RobinSobolev.clipped_vertex_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobinSobolev.mass_branch_strictMono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobinSobolev.mass_branch_exists_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobinSobolev.exact_benchmark_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobinSobolev.mean_square_constant_on_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobinSobolev.averaged_green_minimax' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobinSobolev.central_spike_bifurcation' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== leanchecker ===
+$ ulimit -s unlimited && lake env leanchecker RobinSobolev.Basic
+leanchecker RobinSobolev.Basic exit=0
+=== lean-challenge-check ===
+{
+  "ok": true,
+  "challenge": "lean/Challenge.lean",
+  "sha256": "e37c322cf4f3262532f63369e6e66e8f56d0add7b01f43e21bd04992937896a8",
+  "lines": 119,
+  "theorems": [
+    "RobinSobolev.clipped_vertex_max",
+    "RobinSobolev.mass_branch_strictMono",
+    "RobinSobolev.mass_branch_exists_unique",
+    "RobinSobolev.exact_benchmark_roots",
+    "RobinSobolev.mean_square_constant_on_core",
+    "RobinSobolev.averaged_green_minimax",
+    "RobinSobolev.central_spike_bifurcation"
+  ],
+  "modules": [
+    "RobinSobolev"
+  ],
+  "axioms": {
+    "RobinSobolev.clipped_vertex_max": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RobinSobolev.mass_branch_strictMono": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RobinSobolev.mass_branch_exists_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RobinSobolev.exact_benchmark_roots": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RobinSobolev.mean_square_constant_on_core": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RobinSobolev.averaged_green_minimax": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "RobinSobolev.central_spike_bifurcation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "errors": []
+}
