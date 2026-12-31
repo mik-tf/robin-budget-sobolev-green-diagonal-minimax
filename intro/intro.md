@@ -2,7 +2,7 @@
 title: "Where should you brace an elastic string? Minimax extremals for the Robin Sobolev constant"
 description: "A plain-language introduction to the paper: given a fixed budget of elastic support along a spring-held rod, concentrating all support at the stiffer end creates the largest possible squared deflection per unit quadratic energy, while minimization concentrates at a soft end for small budgets or forms a flat uniform core with endpoint springs above threshold."
 author: "Michaël Perreault"
-date: "2026-12-30"
+date: "2026-12-31"
 format: "article"
 mainfont: "Latin Modern Roman"
 mainfontoptions: "SmallCapsFont=Latin Modern Roman Caps"
@@ -26,7 +26,7 @@ header_title: "Where should you brace an elastic string?"
 
 **Keywords.** Sobolev inequality; Robin boundary condition; Green's function; minimax optimization; elastic string.
 
-*Version 1.0, 2026-12-30. This text is licensed under CC BY 4.0.*
+*Version 1.0.1, 2026-12-31. DOI: [10.5281/zenodo.25822549](https://doi.org/10.5281/zenodo.25822549). This text is licensed under CC BY 4.0.*
 
 Imagine a flexible string stretched from $x = 0$ to $x = 1$. Instead of nailing the two ends down, attach each end to a spring of stiffness $\alpha$ on the left and $\beta$ on the right. Now press down on the string at some point $x$. How far does it sag for a given amount of tension and spring energy? In mathematical physics, the largest squared deflection you can get per unit of quadratic energy is the sharp Sobolev constant $S(V; \alpha, \beta)$, which equals the tallest point along the diagonal of the string's Green's function, $G_V(x, x)$. This introduction accompanies the research paper *Sharp Minimax Extremals, Uniform-Core Rigidity, and Central-Spike Bifurcation for the Robin Budget Sobolev Constant*.
 

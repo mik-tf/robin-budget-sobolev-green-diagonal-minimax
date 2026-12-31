@@ -2,7 +2,7 @@
 title: "Sharp Minimax Extremals, Uniform-Core Rigidity, and Central-Spike Bifurcation for the Robin Budget Sobolev Constant"
 description: "Exact minimax extremals for the 1D Robin Sobolev constant and Green's diagonal maximum under mass budget M: boundary atoms maximize, while minimization puts mass at a soft end for small budgets or forms a uniform core with endpoint atoms above threshold; a central spike hits the ends for a < 2 and a tent raises the constant."
 author: "Michaël Perreault"
-date: "2026-12-30"
+date: "2026-12-31"
 format: "article"
 mainfont: "Latin Modern Roman"
 mainfontoptions: "SmallCapsFont=Latin Modern Roman Caps"
@@ -30,7 +30,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **MSC 2020.** 34B27 (primary); 49R05, 35A23, 34L15 (secondary).
 
-*Version 1.0, 2026-12-30. Research paper. The text is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
+*Version 1.0.1, 2026-12-31. DOI: [10.5281/zenodo.25822549](https://doi.org/10.5281/zenodo.25822549). Research paper. The text is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
 
 ```{=latex}
 \newtheorem{proposition}[theorem]{Proposition}
@@ -367,7 +367,7 @@ The minimax optimization of the one-dimensional Robin Sobolev constant $S(V; \al
 
 # Code and data {#sec.code}
 
-This archive contains the Lean 4 project in `lean/`, the zero-libm C99 certifier and pure-Python verification scripts in `code/`, their outputs and checksums in `results/`, the figures in `figures/`, and an introduction for non-specialists in `intro/`. `make check` runs the Python checks, `make c99` runs the C99 certifier, `make figures` redraws the figures, and `make lean` builds the Lean project. The code and data are archived at https://github.com/mik-tf/robin-budget-sobolev-green-diagonal-minimax; the archived DOI is added in version 1.0.1.
+This archive contains the Lean 4 project in `lean/`, the zero-libm C99 certifier and pure-Python verification scripts in `code/`, their outputs and checksums in `results/`, the figures in `figures/`, and an introduction for non-specialists in `intro/`. `make check` runs the Python checks, `make c99` runs the C99 certifier, `make figures` redraws the figures, and `make lean` builds the Lean project. The code and data are archived at https://github.com/mik-tf/robin-budget-sobolev-green-diagonal-minimax (DOI: 10.5281/zenodo.25822549).
 
 # Acknowledgements {#sec.ack .unnumbered}
 

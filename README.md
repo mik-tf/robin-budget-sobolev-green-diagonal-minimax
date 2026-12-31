@@ -2,7 +2,9 @@
 
 Michaël Perreault, ORCID [0009-0003-0017-7658](https://orcid.org/0009-0003-0017-7658), Independent researcher.
 
-Version 1.0, 2026-12-30. (DOI to be added)
+Version 1.0.1, 2026-12-31. (DOI: [10.5281/zenodo.25822549](https://doi.org/10.5281/zenodo.25822549))
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25822549.svg)](https://doi.org/10.5281/zenodo.25822549)
 
 Given positive Robin boundary stiffnesses `alpha, beta > 0` and a nonnegative potential mass budget `M >= 0`, this paper determines the exact supremum and infimum of the sharp one-dimensional Robin Sobolev constant `S(V; alpha, beta)` (equivalently the Green's function diagonal maximum) over all `V >= 0` with `int_0^1 V = M`, together with all measure extremals and exact attainment thresholds in `L^1_+` (at `M = 0`, the zero measure is uniquely feasible; for `M > 0`, the two endpoints tie as maximizers when `alpha = beta`).
 
@@ -38,7 +40,7 @@ make lean       # builds the Lean 4 project on Mathlib v4.36.0
 
 ## Cite as
 
-Michaël Perreault, *Sharp Minimax Extremals, Uniform-Core Rigidity, and Central-Spike Bifurcation for the Robin Budget Sobolev Constant*, research paper, version 1.0, 2026. See `CITATION.cff`.
+Michaël Perreault, *Sharp Minimax Extremals, Uniform-Core Rigidity, and Central-Spike Bifurcation for the Robin Budget Sobolev Constant*, research paper, version 1.0.1, 2026. See `CITATION.cff`.
 
 ## Licenses
 
